@@ -1,0 +1,19 @@
+{
+  "name": "tenderpreneur",
+  "version": "1.0.0",
+  "description": "Government Tenders Browsing Web Application",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client && npm run build --prefix server",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["tenders", "government", "browse", "notifications"],
+  "author": "",
+  "license": "MIT"
+}

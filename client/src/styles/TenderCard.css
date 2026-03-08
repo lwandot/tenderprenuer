@@ -1,0 +1,121 @@
+.tender-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.tender-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.tender-card-header {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.tender-card-header h3 {
+  margin: 0;
+  flex: 1;
+  font-size: 1.1em;
+  line-height: 1.4;
+}
+
+.days-badge {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.days-badge.urgent {
+  background: #ff4444;
+  font-weight: bold;
+}
+
+.tender-card-body {
+  padding: 20px;
+  flex: 1;
+}
+
+.tender-number {
+  font-weight: bold;
+  color: #667eea;
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+}
+
+.tender-organ {
+  color: #666;
+  margin: 0 0 12px 0;
+  font-size: 0.95em;
+}
+
+.tender-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tag {
+  background: #e8eaf6;
+  color: #667eea;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.8em;
+}
+
+.tender-closing {
+  color: #666;
+  font-size: 0.9em;
+  margin: 0;
+}
+
+.tender-card-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+}
+
+.view-btn {
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+
+.view-btn:hover {
+  background: #764ba2;
+}
+
+@media (max-width: 480px) {
+  .tender-card-header {
+    flex-direction: column;
+  }
+
+  .days-badge {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .tender-card-header h3 {
+    font-size: 1em;
+  }
+}
